@@ -1,4 +1,6 @@
 # QGIS – Heby och Uppsala län
+
+**[Öppna APS GIS-dashboard](13-metadata-dashboard/README.md)** · Kartportfölj, källstatus och acceptans. [Heby under ytan](https://github.com/Motherpher/Beredskap/blob/main/kunskap/HEBY_DASHBOARD.md).
 **Gren:** `spatial/qgis-heby-uppsala-v1` · **Status:** kartprogram och integrationskontrakt etablerade, **inga godkända API-anslutningar eller testkartor ännu**.
 
 ## Varför finns denna gren?

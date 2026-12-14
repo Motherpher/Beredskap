@@ -1,0 +1,13 @@
+{
+  "id": "HEBY_UNDER_YTAN",
+  "kind": "RELATED_SPATIAL_WORKROOM_NOT_NEW_PROJECT",
+  "repository": "Motherpher/Beredskap",
+  "branch": "spatial/qgis-heby-uppsala-v1",
+  "root": "spatial",
+  "as_of": "2026-12-14",
+  "source_ref": "730faa02efb65a15d13a8e8e1b7c4aab746fbc1d",
+  "source_mode": "REPOSITORY_NATIVE",
+  "publication_authorized": false,
+  "projecthub_id": null,
+  "authority": "spatial/README.md and ATLAS.md"
+}
