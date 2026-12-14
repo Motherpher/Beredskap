@@ -1,0 +1,23 @@
+{
+  "id": "HEBY_UNDER_YTAN",
+  "id_kind": "APS_NAVIGATION_LOCATOR_NOT_PROJECT_ID",
+  "repository": "Motherpher/Beredskap",
+  "branch": "main",
+  "root": "kunskap",
+  "object": "kunskap/HEBY_UNDER_YTAN.md",
+  "kind": "KNOWLEDGE_DEVELOPMENT_NOT_FORMAL_RESEARCH",
+  "source_mode": "REPOSITORY_NATIVE",
+  "aps_ref": "https://github.com/Motherpher/form-flode/blob/main/07-cases-and-evidence/assignment-portal-standard-v1.1.md",
+  "as_of": "2026-12-14",
+  "source_cutoff": "2026-11-20",
+  "authority": "governance/CHANGE_ORDER_006_KNOWLEDGE_PLATFORM_AND_GIS.md",
+  "projecthub_id": null,
+  "spatial": {
+    "branch": "spatial/qgis-heby-uppsala-v1",
+    "source_ref": "730faa02efb65a15d13a8e8e1b7c4aab746fbc1d",
+    "planned_maps": 8,
+    "verified_maps": 0,
+    "api_runtime_for_heby": "NOT_VERIFIED"
+  },
+  "boundary": "Existing public knowledge-navigation metadata only; no new empirical findings, sensitive locations, article release, graphics or runtime admission. Counts refer to dated source registers."
+}

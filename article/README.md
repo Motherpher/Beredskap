@@ -1,4 +1,6 @@
 # Artiklar – Heby under ytan
+
+**[Öppna Heby under ytan – APS arbetsdashboard](../kunskap/HEBY_DASHBOARD.md)** · Samlad arbetsnavigation, källstatus, databehov, argument, artiklar och GIS.
 **Redaktionell riktning v1.1 · 20 november 2026**
 
 Beredskap är en kunskapsutvecklingsplattform. *Heby under ytan* är dess fördjupningsarbete – inte ett formellt forskningsprojekt. De två korta populärvetenskapliga samhällsessäerna ska vara **stringenta, skarpa, tankeöppnande och sakligt förankrade**, inte rapportreferat eller anklagelser mot Heby.

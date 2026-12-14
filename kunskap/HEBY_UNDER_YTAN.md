@@ -1,4 +1,6 @@
 # Heby under ytan – perspektiv på översvämningen 2023
+
+**[Öppna Heby under ytan – APS arbetsdashboard](HEBY_DASHBOARD.md)** · Samlad arbetsnavigation, källstatus, databehov, argument, artiklar och GIS.
 **Fördjupningsarbete och kunskapsutveckling inom Beredskap.**
 
 ## Varför Heby?

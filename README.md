@@ -1,4 +1,6 @@
 # Beredskap
+
+**[Öppna Heby under ytan – APS arbetsdashboard](kunskap/HEBY_DASHBOARD.md)** · Samlad arbetsnavigation, källstatus, databehov, argument, artiklar och GIS.
 ### Kunskapsutveckling och operativ design för civilsamhällets roll i kris och samhällelig resiliens
 
 **Form & Flöde · Fördjupning · Samverkan · Data · System · Strategi · Operativ design**

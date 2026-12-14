@@ -1,4 +1,6 @@
 # Beredskap – arbetsdashboard
+
+**[Öppna Heby under ytan – APS arbetsdashboard](kunskap/HEBY_DASHBOARD.md)** · Samlad arbetsnavigation, källstatus, databehov, argument, artiklar och GIS.
 **Läsbar statusöversikt · uppdaterad 2026-11-20 · källor och process i separat register**
 
 > **Arbetets identitet:** Kunskapsutveckling och fördjupning – inte ett formellt forskningsprojekt. Deep Research används för att stärka rapportunderlagen. **GitHub-tabellerna här är en verifierad ögonblicksbild, inte automatisk live-telemetri.**
