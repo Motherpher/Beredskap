@@ -5,6 +5,8 @@
 
 > **Arbetets identitet:** Kunskapsutveckling och fördjupning – inte ett formellt forskningsprojekt. Deep Research används för att stärka rapportunderlagen. **GitHub-tabellerna här är en verifierad ögonblicksbild, inte automatisk live-telemetri.**
 
+![Daterad kunskapsöversikt](kunskap/generated/heby-overview.svg)
+
 ## Överblick
 | Källor | HARP RefA klara | Önskade datamängder | Prövbara argument | Milstolpsärenden | Heby-kartor verifierade |
 |---:|---:|---:|---:|---:|---:|

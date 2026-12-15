@@ -6,6 +6,8 @@
 
 Presentation uppdaterad 2026-12-14. Källregistrens senaste daterade underlag 2026-11-20. Inte en ny empirisk undersökning, live-status eller formell forskningsorganisation. [Gällande direktiv](../governance/CHANGE_ORDER_006_KNOWLEDGE_PLATFORM_AND_GIS.md).
 
+![Källstyrd Heby-översikt](generated/heby-overview.svg)
+
 ## Läget i arbetet
 
 | Källor registrerade | HARP RefA klarerade | Databehov | Prövbara argument |
