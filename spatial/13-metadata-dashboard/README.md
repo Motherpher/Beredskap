@@ -4,6 +4,8 @@
 
 **2026-12-14 · 8 planerade kartprodukter · status från befintlig branch.** Kartprogram och kontrakt etablerade; inga verifierade kartor eller godkänd API-/QGIS-körning i källstate. Detta är en arbetsnavigation, inte en publicerad atlas eller ny forskningsidentitet.
 
+![Planerad kartportfölj och integrationsläge](generated/overview.svg)
+
 ## Kartportfölj
 | ID | Kartprodukt | Fråga | Geo-/tidsnivå | Acceptans |
 |---|---|---|---|---|
